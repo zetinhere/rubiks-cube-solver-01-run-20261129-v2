@@ -30,15 +30,15 @@ Four nested subgroups, restricting one face pair to half-turns per stage:
 
 - **Deterministic:** every search counts nodes, never the clock, and all tables are built
   by deterministic BFS, so two executions on the same set write the same bytes.
-- **Bounded work:** stage 3 is capped at a fixed 10,000,000 nodes per cube, so the whole
-  set of 10 cubes runs in ~26 s on one CPU — inside the 60 s wall.
+- **Bounded work:** stage 3 is capped at a fixed 3,000,000 nodes per cube, so the whole
+  set of 10 cubes runs in ~9 s on one CPU — well inside the 60 s wall.
 - **No shipped tables:** every table is generated at run time, so the repository stays
   far under the 1 MiB limit (26 KiB total).
 
 ## Practice-set results
 
 All 10 practice cubes solved (verified by replaying each solution with the kit's own
-checker): 25–31 moves, mean 27.7, practice score **428,289 / 1,000,000**.
+checker): 25–31 moves, mean 28.0, practice score **423,069 / 1,000,000**.
 
 ## Run it
 

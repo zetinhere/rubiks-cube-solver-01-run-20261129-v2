@@ -524,7 +524,7 @@ function finishStage3(st, aborted = false) {
 }
 
 // ------------------------------------------------------------ driver
-export function solveCube(facelets, nodeLimitStage3 = 10_000_000) {
+export function solveCube(facelets, nodeLimitStage3 = 3_000_000) {
   const st0 = parseFacelets(facelets);
   if (!st0) return { ok: false, why: 'unparseable' };
   const t0 = Date.now();

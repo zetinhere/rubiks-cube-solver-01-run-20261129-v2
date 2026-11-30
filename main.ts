@@ -16,7 +16,7 @@
 // every search counts nodes, never the clock, and all tables are built by
 // deterministic BFS, so two executions on the same set write the same bytes.
 // Table generation is shared across the set's 10 cubes. Stage 3 is capped
-// at a fixed 10,000,000 nodes per cube, so the work per cube is bounded and
+// at a fixed 3,000,000 nodes per cube, so the work per cube is bounded and
 // the whole set stays inside the 60 s wall.
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
